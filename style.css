@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+}
+
+nav {
+  background: #1a1a1a;
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 1rem;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+.slide {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  text-align: center;
+  padding: 20%;
+}
+
+.slide-info {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: row;
+  align-content: normal;
+  padding: 2rem;
+}
+
+.slide-info div{
+    margin-right: 40px;
+}
+
+h1{
+    font-size: 4rem;
+}
+
+h2{
+    font-size: 2.4rem;
+}
+
+h3{
+    font-size: 2rem;
+}
+
+p{
+    font-size: 1.2rem;
+    line-height: 1.8rem;
+    margin-bottom: 24px;
+}
+
+#intro {
+  background: #2c3e50;
+  color: #ecf0f1;
+}
+
+#causes {
+  background: #34495e;
+  color: #ecf0f1;
+}
+
+#major-events {
+  background: #7f8c8d;
+  color: #fff;
+}
+
+#aftermath {
+  background: #95a5a6;
+  color: #2c3e50;
+}
+
+footer {
+  background: #2c3e50;
+  color: #ecf0f1;
+  text-align: center;
+  padding: 1rem;
+}
+
+#intro {
+      background: #2c3e50;
+      color: #ecf0f1;
+      background-image: linear-gradient(to bottom, rgba(224, 219, 219, 0), rgba(0, 0, 0, 1)), url("header.jpg");
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+
+    #major-events {
+      background: #7f8c8d;
+      color: #ecf0f1;
+      background-image: linear-gradient(to bottom, rgba(224, 219, 219, 0), rgba(0, 0, 0, 1)), url("slide3-battle.jpg");
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+
+    #aftermath {
+      background: #95a5a6;
+      color: #ecf0f1;
+      background-image: linear-gradient(to bottom, rgba(224, 219, 219, 0), rgba(0, 0, 0, 1)), url("slide4-aftermath.jpg");
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+    }
